@@ -15,14 +15,15 @@ Here are some ideas to get you started:
 
 # Adilson Mariano Carvalho Júnior
 
-**Full-Stack Web Developer** · Vitória, ES, Brazil · Remote
+**Full-Stack Web Developer** · Vitória, ES, Brazil
 
-I plan, model databases and build websites, APIs and complete web systems. I worked at an online games company, where I handled the whole cycle, from the database to the user interface.
+I plan, model databases and build websites, APIs and complete web systems. I worked for six years at an online game company, where I handled the whole cycle, from the database to the user interface.
 
 ## Tech stack
 
+- **Languages:** JavaScript, TypeScript, Lua, C++
 - **Back-end:** Node.js, Express, Lua (Lapis), REST APIs
-- **Front-end:** React, Next.js, HTMX, JavaScript, Typescript, HTML5, CSS3
+- **Front-end:** React, Next.js, HTMX, HTML5, CSS3
 - **Databases:** MariaDB/MySQL, PostgreSQL, MongoDB, Redis
 - **Infrastructure:** Docker, Docker Compose, Nginx, Linux, Makefile, RabbitMQ
 <!--
